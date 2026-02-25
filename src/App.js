@@ -1,7 +1,11 @@
 import Header from "./components/Header"
 import Song from "./components/Song"
-import logo from "./spotify_logo.webp"
+import Playlist from "./components/Playlist"
+import Controls from "./components/Controls"
+
 import './App.css';
+
+
 
 function App() {
   return (
@@ -11,6 +15,8 @@ function App() {
       </header>
       <main className="App-main">
       <Song />
+      <Controls />
+      <Playlist />
       </main>
     </div>
   );

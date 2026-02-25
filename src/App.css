@@ -16,11 +16,11 @@
 .App-header {
   background-color: #282c34;
   display: flex;
-  
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  font-size: calc(8px + 1.5vmin);
   color: white;
+  cursor: pointer;
 }
 
 .App-link {
@@ -31,6 +31,7 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
@@ -38,18 +39,94 @@
 
 .header {
   width: 100%;
-  display:flex;
-  justify-content:space-around;
+  display: flex;
+  justify-content: space-around;
+  
   img {
     width: 200px;
   }
 
 }
 
-.header_song {
-  background-color: #D43D17;
-  margin-top: 30px;
+.main_controls {
+  background-color: white;
+  width: 100%;
+}
+
+.controls_next {
+  display: inline-flex;
+  align-items: center;
   img {
-    width: 200px;
+    width: 100px;
+    height: 100px;
+    margin-left: 200px;
   }
+}
+
+.controls_info {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  p {
+    margin: 0 50px;
+  }
+}
+
+main {
+  
+  background-color: #D43D17;
+  justify-items: center;
+  height: auto;
+  
+}
+
+.song_card {
+  align-items: center;
+  display: inline-flex;
+  img {
+    width: 400px;
+    margin-top: 5px;
+  }
+}
+
+.song_info {
+  
+  text-align: left;
+  margin-left: 30px;
+  h1 {
+    font-size: 80px;
+  }
+}
+
+.main_playlist {
+  
+  background-color: #282c34;
+  width: 100%;
+  color: white;
+  
+}
+
+.playlist_next {
+  align-items: center;
+  display: inline-flex;
+  width: 100%;
+  
+  img {
+    width: 100px;
+    height: 100px;
+    margin-left: 80px;
+    margin-top: 10px;
+  }
+}
+
+.playlist_info {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  p {
+    margin-left: 30px;
+    margin-right: 150px;
+    
+  }
+    
 }

@@ -11,9 +11,10 @@ class Header extends Component {
     }
 
     componentDidMount() {
-        console.log("montado");
+        console.log("La App se ha cargado correctamente");
         
     }
+    
 
     render() {
         return (

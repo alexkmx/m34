@@ -10,22 +10,21 @@ class Song extends Component {
         }
     }
 
-    componentDidMount() {
-        console.log("montado");
-        
-    }
-
+    
     render() {
         return (
-            <section>
-                <main class="header_song">
+            <main class="main">
+                <section class="song_card">
                     <img src={album} />
-                    <p>Álbum</p>
-                    <h1>Signos(Remastered)</h1>
-                    <p>Soda Stereo * 1986</p>
-                    <p>Cuenta</p>
-                </main>
-            </section>
+                    <section class="song_info">
+                        <p>Álbum</p>
+                        <h1>De Música Ligera(Remastered)</h1>
+                        <p>Soda Stereo * 2007</p>
+                        <p>4:32</p>
+                    </section>
+                </section>
+                       
+            </main>
         )
     }
 
