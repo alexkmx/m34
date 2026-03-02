@@ -2,17 +2,8 @@ import React, { Component } from "react";
 import album from "../a_signos.jpeg";
 import "../App.css";
 
-class Playlist extends Component {
-    constructor(props) {
-        super(props)
-        this.state = {
-
-        }
-    }
-
+const Playlist = () => {
     
-
-    render() {
         return (
             <main class="main_playlist">
                 
@@ -58,7 +49,7 @@ class Playlist extends Component {
                 </section>
             </main>
         )
-    }
+    
 
 }
 

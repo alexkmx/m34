@@ -1,31 +1,24 @@
-import React, {Component} from "react";
+import React from "react";
 import logo from "../spotify_logo.webp";
 import "../App.css";
 
-class Header extends Component {
-    constructor(props) {
-        super(props)
-        this.state =  {
-            
-        }
-    }
+const Header = () =>  {
+    
 
-    componentDidMount() {
+    const componentDidMount = () => {
         console.log("La App se ha cargado correctamente");
         
     }
-    
-
-    render() {
+     
         return (
-            <header class="header">
+            <header className="header">
                 <img src={logo}/>
                 <p>Explorar</p>
                 <p>Cerrar sesión</p>
                 <p>Cuenta</p>
             </header>
         )
-    }
+    
 
 }
 

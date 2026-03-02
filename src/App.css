@@ -128,5 +128,28 @@ main {
     margin-right: 150px;
     
   }
+}
+  .search_next {
+  align-items: center;
+  display: inline-flex;
+  width: 100%;
+  
+  img {
+    width: 100px;
+    height: 100px;
+    margin-left: 80px;
+    margin-top: 10px;
+  }
+}
+
+.searchlist_info {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  p {
+    margin-left: 30px;
+    margin-right: 150px;
+    
+  }
     
 }

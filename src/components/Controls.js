@@ -1,22 +1,15 @@
-import React, { Component } from "react";
+import React from "react";
 import boton from "../play.png";
 import "../App.css";
 
-class Controls extends Component {
-    constructor(props) {
-        super(props)
-        this.state = {
-
-        }
-    }
-
+const Controls = () =>  {
     
-    render() {
+    
         return (
-            <main class="main_controls">
-                <section class="controls_next">
+            <main className="main_controls">
+                <section className="controls_next">
                     <img src={boton} />
-                    <section class="controls_info">
+                    <section className="controls_info">
                         <p>Álbum</p>
                         <p>Persiana Americana</p>
                         <p>Soda Stereo * 2007</p>
@@ -26,7 +19,7 @@ class Controls extends Component {
 
             </main>
         )
-    }
+    
 
 }
 
