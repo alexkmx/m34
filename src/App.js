@@ -1,11 +1,11 @@
 import Header from "./components/Header"
 import Song from "./components/Song"
 import Playlist from "./components/Playlist"
-import Controls from "./components/Controls"
-import Search from "./components/Search"
+import SearchResults from "./components/SearchResults"
 import Library from "./components/Library"
 import './App.css';
-
+import "./css/search.css"
+import "./css/header.css"
 
 
 function App() {
@@ -16,9 +16,9 @@ function App() {
       </header>
       <main className="App-main">
         <Song />
-        <Controls />
+        <Playlist />
         
-        <Search />
+        
         <Library />
       </main>
     </div>
