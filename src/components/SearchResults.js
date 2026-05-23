@@ -1,9 +1,14 @@
 import React from "react";
 import Lupa from "../lupa.png";
 
-const SearchResults = ({ searchText, onSearchTextChange }) => {
+const SearchResults = ({ searchText, onSearchTextChange, onSearchSubmit }) => {
+    const handleSubmit = (event) => {
+        event.preventDefault();
+        if (onSearchSubmit) onSearchSubmit();
+    };
+
     return (
-        <section className="search_next">
+        <form onSubmit={handleSubmit} className="search_next">
             <img src={Lupa} alt="Buscar" />
             <input
                 type="text"
@@ -11,8 +16,8 @@ const SearchResults = ({ searchText, onSearchTextChange }) => {
                 onChange={(event) => onSearchTextChange(event.target.value)}
                 placeholder="Buscar por título"
             />
-
-        </section>
+            <button type="submit">Buscar</button>
+        </form>
     );
 };
 
